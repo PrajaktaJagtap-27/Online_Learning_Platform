@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Course Enrollment - LearnHub</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f4f7fb;
+}
+
+
+.container{
+
+    width:400px;
+    background:white;
+    padding:30px;
+    margin:50px auto;
+    border-radius:10px;
+    box-shadow:0 5px 15px #ccc;
+
+}
+
+
+h2{
+
+text-align:center;
+color:#2563eb;
+
+}
+
+
+input{
+
+width:100%;
+padding:12px;
+margin:10px 0;
+
+}
+
+
+button{
+
+width:100%;
+padding:12px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:5px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+<h2>Course Enrollment</h2>
+
+<h3 id="course"></h3>
+
+
+<input type="text" placeholder="Student Name">
+
+<input type="email" placeholder="Email">
+
+
+<input type="number" placeholder="Phone Number">
+
+
+<button onclick="submitEnroll()">
+Submit
+</button>
+
+
+</div>
+
+
+
+<script>
+
+
+let course = new URLSearchParams(window.location.search).get("course");
+
+
+document.getElementById("course").innerHTML =
+"Selected Course: " + course;
+
+
+
+function submitEnroll(){
+
+alert("Successfully enrolled in " + course);
+
+window.location.href="courses.html";
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

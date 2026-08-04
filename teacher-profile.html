@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teacher Profile - LearnHub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.container{
+    width:80%;
+    margin:40px auto;
+}
+
+.profile-card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    text-align:center;
+}
+
+.profile-card h1{
+    font-size:70px;
+}
+
+.profile-card h2{
+    color:#2563eb;
+    margin:15px 0;
+}
+
+.profile-card p{
+    margin:12px 0;
+    font-size:18px;
+}
+
+.button{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.button:hover{
+    background:#1d4ed8;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h2>LearnHub</h2>
+
+<a href="teachers.html">← Back to Teachers</a>
+
+</header>
+
+<div class="container">
+
+<div class="profile-card">
+
+<h1 id="emoji">👩‍🏫</h1>
+
+<h2 id="name"></h2>
+
+<p><b>Specialization:</b> <span id="specialization"></span></p>
+
+<p><b>Experience:</b> <span id="experience"></span></p>
+
+<p><b>Email:</b> <span id="email"></span></p>
+
+<p><b>Phone:</b> <span id="phone"></span></p>
+
+<p><b>Courses:</b> <span id="courses"></span></p>
+
+<p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+
+<a href="contact-teacher.html" class="button">Contact Teacher</a>
+
+</div>
+
+</div>
+
+<script>
+
+const teacher = new URLSearchParams(window.location.search).get("teacher");
+
+if(teacher=="sakshi"){
+
+document.getElementById("name").innerHTML="Sakshi Bhosale";
+document.getElementById("specialization").innerHTML="Full Stack Developer";
+document.getElementById("experience").innerHTML="8 Years";
+document.getElementById("email").innerHTML="sakshi.bhosale@learnhub.com";
+document.getElementById("phone").innerHTML="+91 9876543210";
+document.getElementById("courses").innerHTML="HTML, CSS, JavaScript, React";
+
+}
+
+else if(teacher=="divya"){
+
+document.getElementById("name").innerHTML="Divya Ankush";
+document.getElementById("specialization").innerHTML="UI / UX Designer";
+document.getElementById("experience").innerHTML="6 Years";
+document.getElementById("email").innerHTML="divya.ankush@learnhub.com";
+document.getElementById("phone").innerHTML="+91 9876543211";
+document.getElementById("courses").innerHTML="Figma, Adobe XD, Photoshop";
+
+}
+
+else if(teacher=="suhani"){
+
+document.getElementById("name").innerHTML="Suhani Sunel";
+document.getElementById("specialization").innerHTML="Data Scientist";
+document.getElementById("experience").innerHTML="10 Years";
+document.getElementById("email").innerHTML="suhani.sunel@learnhub.com";
+document.getElementById("phone").innerHTML="+91 9876543212";
+document.getElementById("courses").innerHTML="Python, Machine Learning, AI";
+
+}
+
+else if(teacher=="somii"){
+
+document.getElementById("name").innerHTML="Somii John";
+document.getElementById("specialization").innerHTML="Cloud Computing Expert";
+document.getElementById("experience").innerHTML="7 Years";
+document.getElementById("email").innerHTML="somii.john@learnhub.com";
+document.getElementById("phone").innerHTML="+91 9876543213";
+document.getElementById("courses").innerHTML="AWS, Azure, DevOps";
+
+}
+
+else{
+
+document.getElementById("name").innerHTML="Teacher Not Found";
+document.getElementById("specialization").innerHTML="-";
+document.getElementById("experience").innerHTML="-";
+document.getElementById("email").innerHTML="-";
+document.getElementById("phone").innerHTML="-";
+document.getElementById("courses").innerHTML="-";
+
+}
+
+</script>
+
+</body>
+</html>

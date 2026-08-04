@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f7fb;
+}
+
+/* Navbar */
+
+header{
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+header h2{
+    margin:0;
+}
+
+header button{
+    background:white;
+    color:#2563eb;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* Dashboard */
+
+.dashboard{
+    width:90%;
+    margin:40px auto;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#2563eb;
+}
+
+.card p{
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* Courses */
+
+.course-section{
+    margin-top:40px;
+}
+
+.course-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.progress{
+    width:100%;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    height:20px;
+    background:#2563eb;
+    width:70%;
+    color:white;
+    text-align:center;
+}
+
+/* Buttons */
+
+.button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.button:hover{
+    background:#1d4ed8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>LearnHub Dashboard</h2>
+
+<button onclick="logout()">Logout</button>
+
+</header>
+
+<div class="dashboard">
+
+<h1>Welcome, Student 👋</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Courses</h3>
+<p>6</p>
+</div>
+
+<div class="card">
+<h3>Certificates</h3>
+<p>3</p>
+</div>
+
+<div class="card">
+<h3>Completed</h3>
+<p>70%</p>
+</div>
+
+</div>
+
+<div class="course-section">
+
+<h2>My Courses</h2>
+
+<a href="courses.html">
+    <button class="button">View All Courses</button>
+</a>
+<a href="teachers.html">
+    <button class="button">Our Teachers</button>
+</a>
+<a href="pricing.html">
+    <button class="button">Pricing</button>
+</a>
+<a href="profile.html">
+    <button class="button">Profile</button>
+</a>
+
+</div>
+
+<script>
+
+function logout(){
+
+alert("Logged Out Successfully");
+
+window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Courses - LearnHub</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f7fb;
+}
+
+/* Navbar */
+
+header{
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+header h2{
+    margin:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+/* Heading */
+
+.title{
+    text-align:center;
+    margin:40px;
+}
+
+/* Course Cards */
+
+.course-container{
+    width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:20px;
+}
+
+.course-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+
+    transition:.3s;
+}
+
+.course-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.course-card h3{
+
+    color:#2563eb;
+
+}
+
+.course-card p{
+
+    color:#555;
+
+}
+
+button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+footer{
+
+    margin-top:40px;
+
+    background:#2563eb;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>LearnHub</h2>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="pricing.html">Pricing</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<div class="title">
+
+<h1>Popular Courses</h1>
+
+<p>Choose a course and start learning today.</p>
+
+</div>
+
+<div class="course-container">
+
+<div class="course-card">
+
+<h3>💻 Web Development</h3>
+
+<p>Learn HTML, CSS, JavaScript, React, and Node.js.</p>
+
+<p><b>Duration:</b> 3 Months</p>
+
+<p><b>Level:</b> Beginner</p>
+
+<button onclick="enroll('Web Development')">
+Enroll Now
+</button>
+
+</div>
+
+<div class="course-card">
+
+<h3>🤖 Artificial Intelligence</h3>
+
+<p>Build AI applications using Python and Machine Learning.</p>
+
+<p><b>Duration:</b> 4 Months</p>
+
+<p><b>Level:</b> Intermediate</p>
+
+<button onclick="enroll('Artificial Intelligence')">
+Enroll Now
+</button>
+
+</div>
+
+<div class="course-card">
+
+<h3>📊 Data Science</h3>
+
+<p>Learn data analysis, visualization, and machine learning.</p>
+
+<p><b>Duration:</b> 5 Months</p>
+
+<p><b>Level:</b> Intermediate</p>
+
+<button onclick="enroll('Data Science')">
+Enroll Now
+</button>
+
+</div>
+
+<div class="course-card">
+
+<h3>☁️ Cloud Computing</h3>
+
+<p>Master AWS, Azure, and Google Cloud.</p>
+
+<p><b>Duration:</b> 3 Months</p>
+
+<p><b>Level:</b> Advanced</p>
+
+<button onclick="enroll('Cloud Computing')">
+Enroll Now
+</button>
+
+</div>
+
+<div class="course-card">
+
+<h3>📱 Android Development</h3>
+
+<p>Build Android apps using Kotlin and Android Studio.</p>
+
+<p><b>Duration:</b> 4 Months</p>
+
+<p><b>Level:</b> Beginner</p>
+
+<button onclick="enroll('Android Development')">
+Enroll Now
+</button>
+
+</div>
+
+<div class="course-card">
+
+<h3>🎨 UI/UX Design</h3>
+
+<p>Create beautiful and user-friendly interfaces.</p>
+
+<p><b>Duration:</b> 2 Months</p>
+
+<p><b>Level:</b> Beginner</p>
+
+<button onclick="enroll('UI/UX Design')">
+Enroll Now
+</button>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 LearnHub | All Rights Reserved
+
+</footer>
+
+<script>
+
+function enroll(course){
+
+    window.location.href = "enroll.html?course=" + encodeURIComponent(course);
+
+}
+
+</script>
+
+</body>
+</html>

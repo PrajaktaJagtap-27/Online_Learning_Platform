@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+}
+
+header{
+background:#2563eb;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.container{
+width:80%;
+margin:40px auto;
+}
+
+.profile-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.profile-card h2{
+
+color:#2563eb;
+
+margin-bottom:20px;
+
+}
+
+.profile-info{
+
+margin:15px 0;
+
+font-size:18px;
+
+}
+
+button{
+
+margin-top:20px;
+
+padding:12px 25px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:6px;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#1d4ed8;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>LearnHub</h2>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="courses.html">Courses</a>
+
+<a href="teachers.html">Teachers</a>
+
+<a href="pricing.html">Pricing</a>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<div class="profile-card">
+
+<h2>Student Profile</h2>
+
+<div class="profile-info">
+<b>Name:</b> Prajakta Jagtap
+</div>
+
+<div class="profile-info">
+<b>Email:</b> student@gmail.com
+</div>
+
+<div class="profile-info">
+<b>Phone:</b> +91 9876543210
+</div>
+
+<div class="profile-info">
+<b>Completed Courses:</b> 6
+</div>
+
+<div class="profile-info">
+<b>Certificates:</b> 3
+</div>
+
+<button onclick="editProfile()">
+Edit Profile
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function editProfile(){
+
+alert("Edit Profile feature coming soon!");
+
+}
+
+</script>
+
+</body>
+</html>

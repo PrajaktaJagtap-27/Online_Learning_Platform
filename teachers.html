@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teachers - LearnHub</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h2{
+    margin:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.title{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.title h1{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.teacher-container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+    padding-bottom:40px;
+}
+
+.teacher-card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.teacher-card:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+}
+
+.teacher-card h2{
+    color:#2563eb;
+    margin:15px 0;
+}
+
+.teacher-card p{
+    margin:8px 0;
+    color:#555;
+}
+
+.profile-btn,
+.contact-btn{
+    display:inline-block;
+    padding:10px 18px;
+    border-radius:6px;
+    text-decoration:none;
+    color:white;
+    margin:8px;
+    font-weight:bold;
+}
+
+.profile-btn{
+    background:#2563eb;
+}
+
+.profile-btn:hover{
+    background:#1d4ed8;
+}
+
+.contact-btn{
+    background:#10b981;
+}
+
+.contact-btn:hover{
+    background:#059669;
+}
+
+footer{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>LearnHub</h2>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="courses.html">Courses</a>
+<a href="pricing.html">Pricing</a>
+
+</nav>
+
+</header>
+
+<div class="title">
+
+<h1>Meet Our Expert Teachers</h1>
+
+<p>Learn from experienced industry professionals.</p>
+
+</div>
+
+<div class="teacher-container">
+
+<!-- Teacher 1 -->
+
+<div class="teacher-card">
+
+<h1>👨‍🏫</h1>
+
+<h2>Sakshi Bhosale</h2>
+
+<p>Full Stack Developer</p>
+
+<p>Experience: 8 Years</p>
+
+<p>★★★★★</p>
+
+<a href="teacher-profile.html?teacher=sakshi" class="profile-btn">View Profile</a>
+
+<a href="contact-teacher.html?teacher=sakshi" class="contact-btn">Contact</a>
+
+</div>
+
+<!-- Teacher 2 -->
+
+<div class="teacher-card">
+
+<h1>👩‍🏫</h1>
+
+<h2>Divya Ankush</h2>
+
+<p>UI / UX Designer</p>
+
+<p>Experience: 6 Years</p>
+
+<p>★★★★★</p>
+
+<a href="teacher-profile.html?teacher=divya" class="profile-btn">View Profile</a>
+
+<a href="contact-teacher.html?teacher=divya" class="contact-btn">Contact</a>
+
+</div>
+
+<!-- Teacher 3 -->
+
+<div class="teacher-card">
+
+<h1>👩‍🏫</h1>
+
+<h2>Suhani Sunel</h2>
+
+<p>Data Scientist</p>
+
+<p>Experience: 10 Years</p>
+
+<p>★★★★★</p>
+
+<a href="teacher-profile.html?teacher=suhani" class="profile-btn">
+View Profile
+</a>
+
+<a href="contact-teacher.html?teacher=suhani" class="contact-btn">Contact</a>
+
+</div>
+
+<!-- Teacher 4 -->
+
+<div class="teacher-card">
+
+<h1>👩‍🏫</h1>
+
+<h2>Somii John</h2>
+
+<p>Cloud Computing Expert</p>
+
+<p>Experience: 7 Years</p>
+
+<p>★★★★★</p>
+
+<a href="teacher-profile.html?teacher=somii" class="profile-btn">
+View Profile
+</a>
+
+<a href="contact-teacher.html?teacher=somii" class="contact-btn">Contact</a>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 LearnHub | All Rights Reserved
+
+</footer>
+
+</body>
+</html>

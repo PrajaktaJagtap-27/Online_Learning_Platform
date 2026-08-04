@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pricing - LearnHub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+}
+
+header{
+background:#2563eb;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.title{
+text-align:center;
+margin:40px;
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+width:90%;
+margin:auto;
+}
+
+.plan{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+.plan h2{
+color:#2563eb;
+margin-bottom:15px;
+}
+
+.price{
+font-size:35px;
+font-weight:bold;
+margin:20px 0;
+}
+
+.plan ul{
+list-style:none;
+margin-bottom:20px;
+}
+
+.plan ul li{
+padding:8px;
+}
+
+button{
+background:#2563eb;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+footer{
+margin-top:50px;
+background:#2563eb;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>LearnHub</h2>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="courses.html">Courses</a>
+
+<a href="teachers.html">Teachers</a>
+
+<a href="dashboard.html">Dashboard</a>
+
+</nav>
+
+</header>
+
+<div class="title">
+
+<h1>Choose Your Plan</h1>
+
+<p>Start learning with the plan that suits you.</p>
+
+</div>
+
+<div class="pricing">
+
+<div class="plan">
+
+<h2>Starter</h2>
+
+<div class="price">₹499/month</div>
+
+<ul>
+
+<li>✔ 5 Courses</li>
+
+<li>✔ Certificates</li>
+
+<li>✔ Community Access</li>
+
+</ul>
+
+<button onclick="buy('Starter')">
+Buy Now
+</button>
+
+</div>
+
+<div class="plan">
+
+<h2>Professional</h2>
+
+<div class="price">₹999/month</div>
+
+<ul>
+
+<li>✔ 20 Courses</li>
+
+<li>✔ Certificates</li>
+
+<li>✔ Live Classes</li>
+
+<li>✔ Projects</li>
+
+</ul>
+
+<button onclick="buy('Professional')">
+Buy Now
+</button>
+
+</div>
+
+<div class="plan">
+
+<h2>Premium</h2>
+
+<div class="price">₹1999/month</div>
+
+<ul>
+
+<li>✔ Unlimited Courses</li>
+
+<li>✔ Live Mentorship</li>
+
+<li>✔ Certificates</li>
+
+<li>✔ Placement Support</li>
+
+<li>✔ Interview Preparation</li>
+
+</ul>
+
+<button onclick="buy('Premium')">
+Buy Now
+</button>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 LearnHub
+
+</footer>
+
+<script>
+
+function buy(plan){
+
+alert("You selected the " + plan + " plan.");
+
+}
+
+</script>
+
+</body>
+</html>

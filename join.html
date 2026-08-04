@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Search Console Verification -->
+<meta name="google-site-verification" content="Bds0NHpPnvERwg4Mn_C7k8ogz88UGHi8Asa6LV5UMiE" />
+<title>Join LearnHub</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="join-container">
+
+<h1>Join LearnHub</h1>
+
+<p>Create your account</p>
+
+
+<form onsubmit="createAccount(event)">
+
+<input type="text" id="name" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<input type="password" id="password" placeholder="Password" required>
+
+<input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+
+<button type="submit">Create Account</button>
+
+</form>
+
+
+<p>
+Already have an account?
+<a href="login.html">Login</a>
+</p>
+
+
+</div>
+
+
+<script>
+
+function createAccount(event){
+
+event.preventDefault();
+
+
+let name = document.getElementById("name").value;
+
+let email = document.getElementById("email").value;
+
+let password = document.getElementById("password").value;
+
+let confirmPassword = document.getElementById("confirmPassword").value;
+
+
+
+if(password !== confirmPassword){
+
+alert("Password does not match");
+
+return;
+
+}
+
+
+// Store account details
+
+localStorage.setItem("name", name);
+
+localStorage.setItem("email", email);
+
+localStorage.setItem("password", password);
+
+
+
+alert("Account created successfully!");
+
+
+// Redirect to login page
+
+window.location.href="login.html";
+
+
+}
+
+</script>
+
+
+</body>
+</html>
